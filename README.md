@@ -632,7 +632,7 @@ Or open an issue on GitHub: [Issues](https://github.com/yourusername/extra_playe
 
 <div align="center">
 
-**Made with ❤️ by Your Team**
+**Made with ❤️ by Bishwa**
 
 ⭐ If you found this project helpful, please consider giving it a star!
 
